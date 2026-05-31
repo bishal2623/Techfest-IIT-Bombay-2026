@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECHFEST 2026 — IIT Bombay</title>
+  <meta name="description" content="Asia's largest science and technology festival at IIT Bombay. Explore the Cyborg Frontier with Robowars, Neural Wars, keynotes, and a ₹1 Crore prize pool.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Share+Tech+Mono&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="cursor-active">
+
+  <!-- Custom Cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- Ambient Grid Background -->
+  <div class="grid-bg"></div>
+  
+  <!-- Glowing Cyber Orbs -->
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo" id="nav-logo-btn">TECH<span>FEST</span></a>
+    <ul class="nav-links" id="nav-menu">
+      <li><a href="#about" class="nav-link-item">Protocol</a></li>
+      <li><a href="#events" class="nav-link-item">Events</a></li>
+      <li><a href="#speakers" class="nav-link-item">Speakers</a></li>
+      <li><a href="#schedule" class="nav-link-item">Timeline</a></li>
+      <li><a href="#sponsors" class="nav-link-item">Partners</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="nav-cta" id="nav-register-cta">Register</button>
+      <button class="menu-btn" id="mobile-menu-btn" aria-label="Toggle Navigation">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="cyborg-face-container">
+      <svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+        <!-- Cyborg head shape -->
+        <ellipse cx="400" cy="220" rx="160" ry="180" fill="none" stroke="#00f5ff" stroke-width="0.8"/>
+        <ellipse cx="400" cy="220" rx="130" ry="150" fill="none" stroke="#00f5ff" stroke-width="0.5"/>
+        <!-- Circuit lines -->
+        <line x1="240" y1="220" x2="160" y2="220" stroke="#00f5ff" stroke-width="0.6"/>
+        <line x1="160" y1="220" x2="120" y2="180" stroke="#00f5ff" stroke-width="0.6"/>
+        <line x1="120" y1="180" x2="60" y2="180" stroke="#00f5ff" stroke-width="0.6"/>
+        <line x1="560" y1="220" x2="640" y2="220" stroke="#00f5ff" stroke-width="0.6"/>
+        <line x1="640" y1="220" x2="680" y2="260" stroke="#00f5ff" stroke-width="0.6"/>
+        <line x1="680" y1="260" x2="740" y2="260" stroke="#00f5ff" stroke-width="0.6"/>
+        <!-- Eyes -->
+        <rect x="335" y="180" width="50" height="25" rx="4" fill="#00f5ff" opacity="0.4"/>
+        <rect x="415" y="180" width="50" height="25" rx="4" fill="#00f5ff" opacity="0.4"/>
+        <!-- Circuit panels -->
+        <rect x="350" y="280" width="100" height="60" rx="3" fill="none" stroke="#00f5ff" stroke-width="0.5"/>
+        <line x1="370" y1="295" x2="430" y2="295" stroke="#00f5ff" stroke-width="0.4"/>
+        <line x1="370" y1="305" x2="420" y2="305" stroke="#00f5ff" stroke-width="0.4"/>
+        <line x1="370" y1="315" x2="440" y2="315" stroke="#00f5ff" stroke-width="0.4"/>
+        <line x1="370" y1="325" x2="410" y2="325" stroke="#00f5ff" stroke-width="0.4"/>
+        <!-- Neck + torso -->
+        <line x1="365" y1="395" x2="360" y2="450" stroke="#00f5ff" stroke-width="0.8"/>
+        <line x1="435" y1="395" x2="440" y2="450" stroke="#00f5ff" stroke-width="0.8"/>
+        <line x1="340" y1="450" x2="460" y2="450" stroke="#00f5ff" stroke-width="0.8"/>
+        <line x1="300" y1="450" x2="300" y2="560" stroke="#00f5ff" stroke-width="0.8"/>
+        <line x1="500" y1="450" x2="500" y2="560" stroke="#00f5ff" stroke-width="0.8"/>
+        <!-- Chest plate -->
+        <rect x="310" y="460" width="180" height="80" rx="4" fill="none" stroke="#00f5ff" stroke-width="0.5"/>
+        <rect x="380" y="478" width="40" height="40" rx="2" fill="none" stroke="#ff003c" stroke-width="0.8"/>
+        <!-- Dots -->
+        <circle cx="240" cy="220" r="4" fill="#00f5ff"/>
+        <circle cx="160" cy="220" r="3" fill="#00f5ff"/>
+        <circle cx="560" cy="220" r="4" fill="#00f5ff"/>
+        <circle cx="640" cy="220" r="3" fill="#00f5ff"/>
+      </svg>
+    </div>
+
+    <div class="hero-eyebrow">IIT Bombay presents</div>
+
+    <h1 class="hero-title" id="main-hero-title">
+      <span class="line1 glitch" data-text="TECHFEST">TECHFEST</span>
+      <span class="line2">2026</span>
+    </h1>
+
+    <p class="hero-sub">Asia's Largest Science &amp; Technology Festival</p>
+
+    <!-- Interactive Stats Grid -->
+    <div class="hero-stats" id="stats-section">
+      <div class="stat-item">
+        <span class="stat-num" id="stat-participants" data-target="200000">0</span>
+        <span class="stat-label">Participants</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" id="stat-countries" data-target="180">0</span>
+        <span class="stat-label">Countries</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" id="stat-prize">₹1Cr+</span>
+        <span class="stat-label">Prize Pool</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" id="stat-events" data-target="40">0</span>
+        <span class="stat-label">Events</span>
+      </div>
+    </div>
+
+    <div class="hero-buttons">
+      <button class="btn-primary" id="hero-register-btn">Register Now</button>
+      <a href="#events" class="btn-secondary">Explore Events</a>
+    </div>
+
+    <div class="scroll-hint">
+      <span class="scroll-hint-txt">Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- COUNTDOWN BAR -->
+  <div class="countdown-bar" id="countdown-anchor">
+    <div class="countdown-inner">
+      <span class="cd-label">Event begins in</span>
+      <div class="cd-unit">
+        <span class="cd-num" id="cd-days">00</span>
+        <span class="cd-txt">Days</span>
+      </div>
+      <div class="cd-sep">:</div>
+      <div class="cd-unit">
+        <span class="cd-num" id="cd-hours">00</span>
+        <span class="cd-txt">Hours</span>
+      </div>
+      <div class="cd-sep">:</div>
+      <div class="cd-unit">
+        <span class="cd-num" id="cd-mins">00</span>
+        <span class="cd-txt">Mins</span>
+      </div>
+      <div class="cd-sep">:</div>
+      <div class="cd-unit">
+        <span class="cd-num" id="cd-secs">00</span>
+        <span class="cd-txt">Secs</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT SECTION (Protocol 01) -->
+  <section class="about-section" id="about">
+    <div class="section-wrap">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="hex-ring">
+            <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+              <!-- Outer hex ring -->
+              <polygon points="200,20 370,110 370,290 200,380 30,290 30,110"
+                fill="none" stroke="rgba(0,245,255,0.2)" stroke-width="1"/>
+              <!-- Dashes on ring -->
+              <polygon points="200,20 370,110 370,290 200,380 30,290 30,110"
+                fill="none" stroke="rgba(0,245,255,0.5)" stroke-width="1.5"
+                stroke-dasharray="8 6"/>
+              <!-- Inner decorative rings -->
+              <circle cx="200" cy="200" r="155" fill="none" stroke="rgba(0,245,255,0.08)" stroke-width="1"/>
+              <circle cx="200" cy="200" r="130" fill="none" stroke="rgba(0,245,255,0.06)" stroke-width="1" stroke-dasharray="4 8"/>
+              <!-- Corner dots -->
+              <circle cx="200" cy="20" r="4" fill="#00f5ff"/>
+              <circle cx="370" cy="110" r="4" fill="#00f5ff"/>
+              <circle cx="370" cy="290" r="4" fill="#00f5ff"/>
+              <circle cx="200" cy="380" r="4" fill="#00f5ff"/>
+              <circle cx="30" cy="290" r="4" fill="#00f5ff"/>
+              <circle cx="30" cy="110" r="4" fill="#00f5ff"/>
+              <!-- Scan lines -->
+              <line x1="30" y1="200" x2="370" y2="200" stroke="rgba(0,245,255,0.06)" stroke-width="0.5"/>
+              <line x1="200" y1="20" x2="200" y2="380" stroke="rgba(0,245,255,0.06)" stroke-width="0.5"/>
+            </svg>
+            <div class="hex-center">
+              <span class="hex-center-num">25</span>
+              <span class="hex-center-txt">Annual Edition</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <div class="section-header" style="text-align:left; margin-bottom: 2rem;">
+            <span class="section-tag">// Protocol 01</span>
+            <h2 class="section-title">Where <span>Human</span><br>Meets Machine</h2>
+            <div class="section-line" style="margin-left:0;"></div>
+          </div>
+          <p>
+            <strong>Techfest IIT Bombay</strong> is Asia's largest science and technology festival,
+            drawing over two hundred thousand participants from more than 180 countries.
+            For a quarter century, it has been the nexus where innovation meets imagination.
+          </p>
+          <p>
+            The 2026 edition embraces the **Cyborg Frontier** — exploring the blurred boundary
+            between biological intelligence and artificial augmentation. From neural interfaces
+            to autonomous systems, witness the technologies shaping humanity's next evolution.
+          </p>
+          <p>
+            Competitions, exhibitions, lectures by Nobel laureates, and immersive workshops.
+            Three days, infinite possibilities.
+          </p>
+          <div class="about-chips">
+            <div class="chip">AI &amp; Neural Tech</div>
+            <div class="chip">Robotics</div>
+            <div class="chip">Quantum Computing</div>
+            <div class="chip">BioTech</div>
+            <div class="chip">Space Systems</div>
+            <div class="chip">Cybernetics</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS SECTION (Protocol 02) -->
+  <section class="events-section" id="events">
+    <div class="section-wrap">
+      <div class="section-header">
+        <span class="section-tag">// Protocol 02</span>
+        <h2 class="section-title">Event <span>Matrix</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="events-grid">
+
+        <!-- Card 1: Robowars -->
+        <div class="event-card" data-event="robowars">
+          <div class="corner-decor"></div>
+          <div class="event-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="20" stroke="#00f5ff" stroke-width="1.5"/>
+              <circle cx="24" cy="24" r="8" stroke="#00f5ff" stroke-width="1.5" fill="rgba(0,245,255,0.1)"/>
+              <line x1="24" y1="4" x2="24" y2="16" stroke="#00f5ff" stroke-width="1.5"/>
+              <line x1="24" y1="32" x2="24" y2="44" stroke="#00f5ff" stroke-width="1.5"/>
+              <line x1="4" y1="24" x2="16" y2="24" stroke="#00f5ff" stroke-width="1.5"/>
+              <line x1="32" y1="24" x2="44" y2="24" stroke="#00f5ff" stroke-width="1.5"/>
+              <circle cx="24" cy="24" r="3" fill="#00f5ff"/>
+            </svg>
+          </div>
+          <span class="event-tag">// Competition</span>
+          <h3 class="event-name">Robowars</h3>
+          <p class="event-desc">Build combat machines and battle in the arena. Engineering meets gladiatorial combat in this crowd-favourite.</p>
+          <div class="event-bottom">
+            <div class="event-prize">₹5,00,000 <span>// PRIZE POOL</span></div>
+            <span class="event-action">Details &rarr;</span>
+          </div>
+        </div>
+
+        <!-- Card 2: Neural Wars -->
+        <div class="event-card red" data-event="neural-wars">
+          <div class="corner-decor"></div>
+          <div class="event-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="12" width="36" height="28" rx="3" stroke="#ff003c" stroke-width="1.5"/>
+              <line x1="6" y1="20" x2="42" y2="20" stroke="#ff003c" stroke-width="1"/>
+              <line x1="18" y1="8" x2="18" y2="12" stroke="#ff003c" stroke-width="1.5"/>
+              <line x1="30" y1="8" x2="30" y2="12" stroke="#ff003c" stroke-width="1.5"/>
+              <rect x="14" y="26" width="8" height="8" rx="1" fill="rgba(255,0,60,0.2)" stroke="#ff003c" stroke-width="1"/>
+              <rect x="26" y="26" width="8" height="8" rx="1" fill="rgba(255,0,60,0.2)" stroke="#ff003c" stroke-width="1"/>
+            </svg>
+          </div>
+          <span class="event-tag">// AI Challenge</span>
+          <h3 class="event-name">Neural Wars</h3>
+          <p class="event-desc">Pit your machine learning models against each other in real-time adversarial scenarios and classification challenges.</p>
+          <div class="event-bottom">
+            <div class="event-prize" style="color:var(--red)">₹3,00,000 <span>// PRIZE POOL</span></div>
+            <span class="event-action" style="color:var(--red)">Details &rarr;</span>
+          </div>
+        </div>
+
+        <!-- Card 3: Grand Prix -->
+        <div class="event-card gold" data-event="grand-prix">
+          <div class="corner-decor"></div>
+          <div class="event-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="24,4 28,18 44,18 32,28 36,42 24,33 12,42 16,28 4,18 20,18" stroke="#ffd700" stroke-width="1.5" fill="rgba(255,215,0,0.05)"/>
+              <circle cx="24" cy="24" r="6" stroke="#ffd700" stroke-width="1.5" fill="rgba(255,215,0,0.1)"/>
+            </svg>
+          </div>
+          <span class="event-tag">// Flagship</span>
+          <h3 class="event-name">Techfest Grand Prix</h3>
+          <p class="event-desc">The ultimate multi-disciplinary challenge spanning robotics, coding, design, and strategy across 3 days.</p>
+          <div class="event-bottom">
+            <div class="event-prize" style="color:var(--gold)">₹10,00,000 <span>// GRAND prize</span></div>
+            <span class="event-action" style="color:var(--gold)">Details &rarr;</span>
+          </div>
+        </div>
+
+        <!-- Card 4: Quant Quest -->
+        <div class="event-card" data-event="quant-quest">
+          <div class="corner-decor"></div>
+          <div class="event-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polyline points="4,36 14,20 22,28 30,14 38,22 44,12" stroke="#00f5ff" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+              <circle cx="44" cy="12" r="3" fill="#00f5ff"/>
+              <line x1="4" y1="40" x2="44" y2="40" stroke="rgba(0,245,255,0.3)" stroke-width="0.8"/>
+            </svg>
+          </div>
+          <span class="event-tag">// Finance</span>
+          <h3 class="event-name">Quant Quest</h3>
+          <p class="event-desc">Algorithmic trading competition. Build quantitative models and compete on simulated financial markets.</p>
+          <div class="event-bottom">
+            <div class="event-prize">₹2,00,000 <span>// PRIZE POOL</span></div>
+            <span class="event-action">Details &rarr;</span>
+          </div>
+        </div>
+
+        <!-- Card 5: BrainHack -->
+        <div class="event-card red" data-event="brainhack">
+          <div class="corner-decor"></div>
+          <div class="event-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="24" r="8" stroke="#ff003c" stroke-width="1.5"/>
+              <circle cx="36" cy="24" r="8" stroke="#ff003c" stroke-width="1.5"/>
+              <line x1="20" y1="24" x2="28" y2="24" stroke="#ff003c" stroke-width="1.5"/>
+              <line x1="12" y1="8" x2="12" y2="4" stroke="#ff003c" stroke-width="1.5"/>
+              <line x1="36" y1="8" x2="36" y2="4" stroke="#ff003c" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <span class="event-tag">// Hackathon</span>
+          <h3 class="event-name">BrainHack 48</h3>
+          <p class="event-desc">48-hour hackathon focused on neural interface and brain-computer interaction tech. Build the future of human augmentation.</p>
+          <div class="event-bottom">
+            <div class="event-prize" style="color:var(--red)">₹4,00,000 <span>// PRIZE POOL</span></div>
+            <span class="event-action" style="color:var(--red)">Details &rarr;</span>
+          </div>
+        </div>
+
+        <!-- Card 6: Zero Gravity -->
+        <div class="event-card" data-event="zero-gravity">
+          <div class="corner-decor"></div>
+          <div class="event-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="8" width="14" height="14" rx="2" stroke="#00f5ff" stroke-width="1.5"/>
+              <rect x="26" y="8" width="14" height="14" rx="2" stroke="#00f5ff" stroke-width="1.5"/>
+              <rect x="8" y="26" width="14" height="14" rx="2" stroke="#00f5ff" stroke-width="1.5"/>
+              <rect x="26" y="26" width="14" height="14" rx="2" stroke="#00f5ff" stroke-width="1.5" fill="rgba(0,245,255,0.1)"/>
+              <line x1="22" y1="15" x2="26" y2="15" stroke="#00f5ff" stroke-width="1"/>
+              <line x1="15" y1="22" x2="15" y2="26" stroke="#00f5ff" stroke-width="1"/>
+              <line x1="33" y1="22" x2="33" y2="26" stroke="#00f5ff" stroke-width="1"/>
+              <line x1="22" y1="33" x2="26" y2="33" stroke="#00f5ff" stroke-width="1"/>
+            </svg>
+          </div>
+          <span class="event-tag">// Space Tech</span>
+          <h3 class="event-name">Zero Gravity</h3>
+          <p class="event-desc">Microgravity engineering challenge. Design and simulate spacecraft systems for deep-space missions.</p>
+          <div class="event-bottom">
+            <div class="event-prize">₹2,50,000 <span>// PRIZE POOL</span></div>
+            <span class="event-action">Details &rarr;</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- KEYNOTE SPEAKERS SECTION (Protocol 03) -->
+  <section class="speakers-section" id="speakers">
+    <div class="section-wrap">
+      <div class="section-header">
+        <span class="section-tag">// Protocol 03</span>
+        <h2 class="section-title">Keynote <span>Nodes</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="speakers-grid">
+        <div class="speaker-card">
+          <div class="speaker-avatar">NK</div>
+          <h3 class="speaker-name">Dr. N. Kumar</h3>
+          <p class="speaker-role">ISRO // Chief Scientist</p>
+          <p class="speaker-topic">Mars Mission 2036</p>
+        </div>
+        <div class="speaker-card">
+          <div class="speaker-avatar">PR</div>
+          <h3 class="speaker-name">Prof. P. Rao</h3>
+          <p class="speaker-role">MIT // BCI Lab</p>
+          <p class="speaker-topic">Neural Interfaces</p>
+        </div>
+        <div class="speaker-card">
+          <div class="speaker-avatar">AS</div>
+          <h3 class="speaker-name">Aditi Shah</h3>
+          <p class="speaker-role">DeepMind // Research Lead</p>
+          <p class="speaker-topic">AGI Safety Protocols</p>
+        </div>
+        <div class="speaker-card">
+          <div class="speaker-avatar">RV</div>
+          <h3 class="speaker-name">Rahul Verma</h3>
+          <p class="speaker-role">Neuralink // CTO</p>
+          <p class="speaker-topic">Cyborg Augmentation</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE SECTION (Protocol 04) -->
+  <section class="timeline-section" id="schedule">
+    <div class="section-wrap">
+      <div class="section-header">
+        <span class="section-tag">// Protocol 04</span>
+        <h2 class="section-title">Event <span>Timeline</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+        
+        <div class="tl-item">
+          <div class="tl-content">
+            <span class="tl-date">Oct 1, 2026</span>
+            <h3 class="tl-title">Registrations Open</h3>
+            <p class="tl-desc">Individual and team registrations begin. Early bird passes available for the first 5000 participants.</p>
+          </div>
+          <div class="tl-dot-wrap"><div class="tl-dot"></div></div>
+          <div class="tl-empty"></div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-empty"></div>
+          <div class="tl-dot-wrap"><div class="tl-dot"></div></div>
+          <div class="tl-content">
+            <span class="tl-date">Nov 15, 2026</span>
+            <h3 class="tl-title">Online Qualifiers</h3>
+            <p class="tl-desc">Remote qualifying rounds for Robowars, Neural Wars, and Quant Quest. Top teams advance to the finals.</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-content">
+            <span class="tl-date">Dec 18, 2026</span>
+            <h3 class="tl-title">Day 01 — Initialization</h3>
+            <p class="tl-desc">Opening ceremony, keynote addresses, exhibition halls open. BrainHack 48 begins at midnight.</p>
+          </div>
+          <div class="tl-dot-wrap"><div class="tl-dot" style="border-color:var(--red); box-shadow:0 0 15px rgba(255,0,60,0.5);"></div></div>
+          <div class="tl-empty"></div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-empty"></div>
+          <div class="tl-dot-wrap"><div class="tl-dot" style="border-color:var(--gold); box-shadow:0 0 15px rgba(255,215,0,0.5);"></div></div>
+          <div class="tl-content">
+            <span class="tl-date">Dec 19, 2026</span>
+            <h3 class="tl-title">Day 02 — Core Sequence</h3>
+            <p class="tl-desc">Robowars finals, Grand Prix heats, speaker sessions, workshop tracks running through the day.</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-content">
+            <span class="tl-date">Dec 20, 2026</span>
+            <h3 class="tl-title">Day 03 — Grand Finale</h3>
+            <p class="tl-desc">Grand Prix finals, award ceremony, ₹1 Crore prize distribution, closing performances and exhibitions.</p>
+          </div>
+          <div class="tl-dot-wrap"><div class="tl-dot"></div></div>
+          <div class="tl-empty"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SPONSORS / PARTNERS (Protocol 05) -->
+  <section class="sponsors-section" id="sponsors">
+    <div class="section-wrap">
+      <div class="section-header" style="margin-bottom:2.5rem;">
+        <span class="section-tag">// Protocol 05 — Tech Partners</span>
+      </div>
+    </div>
+    <div class="sponsors-scroll">
+      <div class="sponsors-track">
+        <div class="sponsor-item">ISRO</div>
+        <div class="sponsor-item">DRDO</div>
+        <div class="sponsor-item">TATA Group</div>
+        <div class="sponsor-item">Reliance Jio</div>
+        <div class="sponsor-item">Intel</div>
+        <div class="sponsor-item">Texas Instruments</div>
+        <div class="sponsor-item">Boeing India</div>
+        <div class="sponsor-item">Qualcomm</div>
+        <div class="sponsor-item">Microsoft</div>
+        <div class="sponsor-item">Google</div>
+        <!-- Duplicated items for seamless infinite scroll loops -->
+        <div class="sponsor-item">ISRO</div>
+        <div class="sponsor-item">DRDO</div>
+        <div class="sponsor-item">TATA Group</div>
+        <div class="sponsor-item">Reliance Jio</div>
+        <div class="sponsor-item">Intel</div>
+        <div class="sponsor-item">Texas Instruments</div>
+        <div class="sponsor-item">Boeing India</div>
+        <div class="sponsor-item">Qualcomm</div>
+        <div class="sponsor-item">Microsoft</div>
+        <div class="sponsor-item">Google</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTER TRIGGER PANEL -->
+  <section class="register-section" id="register">
+    <div class="section-wrap">
+      <div class="register-box">
+        <h2 class="section-title glitch" data-text="INITIATE SEQUENCE">INITIATE <span>SEQUENCE</span></h2>
+        <p>Join two hundred thousand minds at Asia's most electric festival of technology. Secure your coordinates.</p>
+        <div class="register-form">
+          <input type="email" id="quick-email-input" placeholder="Your neural address (email)" aria-label="Quick Email Registration">
+          <input type="text" id="quick-inst-input" placeholder="Institution identifier" aria-label="Institution Identifier">
+          <button type="button" id="quick-transmit-btn">Transmit &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <a href="#" class="footer-logo">TECH<span>FEST</span> 2026</a>
+    <div class="footer-iit">Indian Institute of Technology Bombay</div>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#events">Events</a>
+      <a href="#speakers">Speakers</a>
+      <a href="#schedule">Timeline</a>
+      <a href="#sponsors">Partners</a>
+    </div>
+    <div class="footer-copy">
+      © 2026 Techfest IIT Bombay. All systems operational.<br>
+      <span style="color:rgba(0,245,255,0.35); font-size:0.65rem;">SYSTEM ID: TF26-IITB-CYBORG // BUILD v3.0.0</span>
+    </div>
+  </footer>
+
+  <!-- DYNAMIC DATA STREAM TICKER -->
+  <div class="data-ticker">
+    <div class="ticker-inner">
+      <div class="ticker-item"><span>SYS</span> TECHFEST 2026 ONLINE :: INITIATING CYBORG PROTOCOL</div>
+      <div class="ticker-item"><span>>>></span> REGISTRATIONS LIVE :: 24,891 PARTICIPANTS ENROLLED</div>
+      <div class="ticker-item"><span>NFO</span> VENUE: IIT BOMBAY, POWAI, MUMBAI</div>
+      <div class="ticker-item"><span>>>></span> DATES: DEC 18-20, 2026</div>
+      <div class="ticker-item"><span>SYS</span> PRIZE POOL: ₹1,00,00,000+ :: 40+ EVENTS ACTIVE</div>
+      <div class="ticker-item"><span>>>></span> NEURAL_LINK ESTABLISHED :: HUMAN-MACHINE FRONTIER UNLOCKED</div>
+      <!-- Duplicate content for infinite marquee loop -->
+      <div class="ticker-item"><span>SYS</span> TECHFEST 2026 ONLINE :: INITIATING CYBORG PROTOCOL</div>
+      <div class="ticker-item"><span>>>></span> REGISTRATIONS LIVE :: 24,891 PARTICIPANTS ENROLLED</div>
+      <div class="ticker-item"><span>NFO</span> VENUE: IIT BOMBAY, POWAI, MUMBAI</div>
+      <div class="ticker-item"><span>>>></span> DATES: DEC 18-20, 2026</div>
+      <div class="ticker-item"><span>SYS</span> PRIZE POOL: ₹1,00,00,000+ :: 40+ EVENTS ACTIVE</div>
+      <div class="ticker-item"><span>>>></span> NEURAL_LINK ESTABLISHED :: HUMAN-MACHINE FRONTIER UNLOCKED</div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE MOCK CYBORG TERMINAL DRAWER -->
+  <div class="terminal-drawer minimized" id="terminal-drawer">
+    <div class="terminal-header" id="terminal-header">
+      <div class="terminal-title">
+        <div class="terminal-status-dot"></div>
+        <span>CYBORG_TERMINAL // v1.0.0</span>
+      </div>
+      <div class="terminal-controls">
+        <button class="terminal-control-btn" id="terminal-toggle-btn" aria-label="Toggle Terminal">▲</button>
+      </div>
+    </div>
+    <div class="terminal-body">
+      <div class="terminal-history" id="terminal-history">
+        <div class="terminal-row output">Welcome to Techfest 2026 Cyborg Neural Terminal.
+Type "help" for a list of available protocols.</div>
+      </div>
+      <div class="terminal-input-row">
+        <span class="terminal-prompt">TF26></span>
+        <input type="text" class="terminal-input" id="terminal-input" placeholder="Type a protocol command..." aria-label="Terminal Input" autocomplete="off" spellcheck="false">
+      </div>
+    </div>
+  </div>
+
+  <!-- EVENT DETAIL POPUP MODAL -->
+  <div class="modal-overlay" id="event-modal-overlay">
+    <div class="modal-box">
+      <button class="modal-close" id="event-modal-close">[CLOSE_X]</button>
+      <span class="modal-tag" id="modal-event-tag">// Event details</span>
+      <h2 class="modal-title" id="modal-event-title">Event Title</h2>
+      <p class="modal-desc" id="modal-event-desc">Event description goes here. Cyber-enhanced detail descriptions loading...</p>
+      <div class="modal-details">
+        <div class="modal-detail-item">
+          <span>Target Platform:</span>
+          <span id="modal-event-platform">Hardware / Simulation</span>
+        </div>
+        <div class="modal-detail-item">
+          <span>Prize Value:</span>
+          <span id="modal-event-prize">₹2,00,000</span>
+        </div>
+        <div class="modal-detail-item">
+          <span>Timeline Frame:</span>
+          <span id="modal-event-dates">Dec 18 - 20, 2026</span>
+        </div>
+      </div>
+      <button class="modal-cta" id="modal-register-cta">Connect Registration Node</button>
+    </div>
+  </div>
+
+  <!-- MULTI-STEP REGISTRATION MODAL -->
+  <div class="modal-overlay" id="reg-modal-overlay">
+    <div class="modal-box">
+      <button class="modal-close" id="reg-modal-close">[ABORT_SEQUENCE]</button>
+      <span class="modal-tag">// INITIATING CYBORG CORE</span>
+      <h2 class="modal-title">Registration Panel</h2>
+      
+      <!-- Progress Bar -->
+      <div class="reg-progress">
+        <div class="reg-progress-bar" id="reg-progress-bar"></div>
+        <div class="reg-p-dot active" data-step="1"></div>
+        <div class="reg-p-dot" data-step="2"></div>
+        <div class="reg-p-dot" data-step="3"></div>
+      </div>
+
+      <!-- Step 1: General Info -->
+      <div class="reg-step active" data-step="1">
+        <div class="reg-form-group">
+          <label for="reg-email">Neural Address (Email)</label>
+          <input type="email" id="reg-email" placeholder="cyber@iitb.ac.in" required>
+        </div>
+        <div class="reg-form-group">
+          <label for="reg-name">Identity Handle (Full Name)</label>
+          <input type="text" id="reg-name" placeholder="Alex Mercer" required>
+        </div>
+      </div>
+
+      <!-- Step 2: Affiliation & Focus -->
+      <div class="reg-step" data-step="2">
+        <div class="reg-form-group">
+          <label for="reg-institution">Institution / Grid ID</label>
+          <input type="text" id="reg-institution" placeholder="IIT Bombay" required>
+        </div>
+        <div class="reg-form-group">
+          <label for="reg-track">Neural Synergy Path (Select Event Track)</label>
+          <select id="reg-track">
+            <option value="robowars">Robowars (Gladiator Arena)</option>
+            <option value="neural-wars">Neural Wars (AI Simulation)</option>
+            <option value="grand-prix">Grand Prix (Multi-Disciplinary)</option>
+            <option value="quant-quest">Quant Quest (Trading Algorithmic)</option>
+            <option value="brainhack">BrainHack 48 (BCI Hackathon)</option>
+            <option value="zero-gravity">Zero Gravity (Space Systems)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Step 3: Synching Sequence -->
+      <div class="reg-step" data-step="3">
+        <p style="text-align: center; font-family: 'Share Tech Mono', monospace; font-size: 1.1rem;" id="reg-success-header">READY FOR TRANSMISSION</p>
+        <div class="reg-status-msg" id="reg-status-msg">
+          Click "Sync Node" below to establish the connection and register your coordinates.
+        </div>
+      </div>
+
+      <!-- Control Buttons -->
+      <div class="reg-btn-wrap">
+        <button class="reg-btn prev" id="reg-prev-btn" style="display: none;">Back</button>
+        <button class="reg-btn next" id="reg-next-btn">Continue</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
